@@ -1,13 +1,16 @@
 class Harrington < Formula
   desc "Build apps with AI models, from idea to release, in your terminal"
   homepage "https://harrington.technology"
-  url "https://github.com/Neon-Atlas/homebrew-tap/releases/download/v1.0.0/harrington-1.0.0.tar.gz"
-  sha256 "2364f9790de569f53bdfaf4dac660ede6bb1d50b87d486d99fada07064aa0bc7"
-  version "1.0.0"
+  url "https://github.com/Neon-Atlas/homebrew-tap/releases/download/v1.0.1/harrington-1.0.1.tar.gz"
+  sha256 "e564c7011ab895d4b435853fc8a798b695f1cf0afc32ee38fa29930214b2cc2f"
+  version "1.0.1"
 
   depends_on arch: :arm64
   depends_on :macos
   depends_on "node@26"
+
+  # Proprietary: see LICENSE in the download and harrington.technology/terms.
+  license :cannot_represent
 
   def install
     libexec.install Dir["*"]
