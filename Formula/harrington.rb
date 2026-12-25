@@ -1,9 +1,9 @@
 class Harrington < Formula
   desc "Build apps with AI models, from idea to release, in your terminal"
   homepage "https://harrington.technology"
-  url "https://github.com/Neon-Atlas/harrington/releases/download/v1.11.0/harrington-1.11.0.tar.gz"
-  sha256 "702c98c111345209e1abd4caf71cce15b4a5e9d5d014a6f2d495672db9668d7f"
-  version "1.11.0"
+  url "https://github.com/Neon-Atlas/harrington/releases/download/v1.12.0/harrington-1.12.0.tar.gz"
+  sha256 "f1b3b9b769b966484453f36b9cc610af8bc57b2605e6331e3dee8cbbad7b82cf"
+  version "1.12.0"
 
   depends_on arch: :arm64
   depends_on :macos
